@@ -19,7 +19,7 @@ A curated collection of LeetCode solutions in C++.
 
 ## 📈 Progress
 
-Solved Problems: <!-- SOLVED_COUNT -->167<!-- SOLVED_COUNT -->
+Solved Problems: <!-- SOLVED_COUNT -->168<!-- SOLVED_COUNT -->
 
 🔥 Current Streak & Activity
 
